@@ -16,7 +16,7 @@ export default function ComplianceBar() {
           </Link>
         </p>
         <div className="hidden md:block w-1 h-1 rounded-full bg-slate-800" />
-        <p className="text-slate-400">UK Gambling Commission Regulated</p>
+        <p className="text-slate-400">Regulated & Secure</p>
       </div>
     </div>
   );
