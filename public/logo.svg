@@ -1,0 +1,10 @@
+<svg width="640" height="160" viewBox="0 0 640 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="160" rx="20" fill="#0f051d"/>
+  <path d="M60 40L80 30L100 40V120L80 130L60 120V40Z" fill="#8b5cf6"/>
+  <path d="M80 50L90 65H70L80 50Z" fill="white" fill-opacity="0.8"/>
+  <path d="M80 110L70 95H90L80 110Z" fill="white" fill-opacity="0.8"/>
+  <text x="130" y="95" font-family="Arial" font-weight="900" font-size="64" fill="#8b5cf6">FARID</text>
+  <text x="340" y="95" font-family="Arial" font-weight="900" font-size="64" fill="#f97316">UK</text>
+  <text x="440" y="95" font-family="Arial" font-weight="500" font-size="32" fill="white">CASINO</text>
+  <text x="130" y="130" font-family="Arial" font-weight="700" font-size="14" fill="#4b5563" letter-spacing="0.4em">FARIDUK.COM</text>
+</svg>

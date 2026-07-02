@@ -1,26 +1,112 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #020617;
+  --foreground: #f8fafc;
+  --card-bg: #0f172a;
+  --primary: #fbbf24;
+  --accent: #3b82f6;
+  --gold: #fbbf24;
+  --silver: #e2e8f0;
+  --chrome: linear-gradient(180deg, #ffffff 0%, #94a3b8 100%);
 }
 
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-card-bg: var(--card-bg);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-gold: var(--gold);
+  --color-silver: var(--silver);
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@utility gold-text {
+  background-image: linear-gradient(to bottom, #fde68a, #fbbf24, #b45309);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 900;
+}
+
+@utility silver-text {
+  background-image: linear-gradient(to bottom, white, #cbd5e1, #64748b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 900;
+}
+
+@utility casino-card-bg {
+  background-color: #0f172a;
+  border-width: 1px;
+  border-color: rgba(59, 130, 246, 0.1);
+  transition-property: all;
+  transition-duration: 500ms;
+
+  &:hover {
+    border-color: rgba(59, 130, 246, 0.3);
+  }
+}
+
+@utility felt-texture {
+  background-image: 
+    radial-gradient(circle at 2px 2px, rgba(59, 130, 246, 0.05) 1px, transparent 0),
+    linear-gradient(to bottom, #020617, #0f172a);
+  background-size: 24px 24px, 100% 100%;
+}
+
+@utility casino-glow {
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.15);
+}
+
+@utility gold-shimmer {
+  background: linear-gradient(
+    45deg,
+    #b45309 0%,
+    #fbbf24 50%,
+    #b45309 100%
+  );
+  background-size: 200% auto;
+  animation: shimmer 3s linear infinite;
+}
+
+@utility blue-glow-text {
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5), 0 0 20px rgba(59, 130, 246, 0.3);
+}
+
+@keyframes shimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.corner-accent {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--primary);
+  opacity: 0.3;
+}
+
+.corner-tl { top: 0; left: 0; border-right: 0; border-bottom: 0; border-radius: 12px 0 0 0; }
+.corner-tr { top: 0; right: 0; border-left: 0; border-bottom: 0; border-radius: 0 12px 0 0; }
+.corner-bl { bottom: 0; left: 0; border-right: 0; border-top: 0; border-radius: 0 0 0 12px; }
+.corner-br { bottom: 0; right: 0; border-left: 0; border-top: 0; border-radius: 0 0 12px 0; }
+
+.metallic-btn {
+  background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+  box-shadow: 0 4px 0 #92400e, 0 10px 20px rgba(217, 119, 6, 0.3);
+  transition: all 0.2s ease;
+}
+
+.metallic-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #92400e, 0 5px 10px rgba(217, 119, 6, 0.3);
 }

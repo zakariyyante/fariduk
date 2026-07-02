@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M32 4L12 12V32C12 44 20 54 32 60C44 54 52 44 52 32V12L32 4Z" fill="#020617" stroke="#fbbf24" stroke-width="2"/>
+  <path d="M32 15L36 22H28L32 15Z" fill="#fbbf24"/>
+  <path d="M24 22L28 26H20L24 22Z" fill="#fbbf24"/>
+  <path d="M40 22L44 26H36L40 22Z" fill="#fbbf24"/>
+  <rect x="20" y="26" width="24" height="4" fill="#fbbf24"/>
+  <text x="32" y="45" font-family="Arial" font-weight="900" font-size="16" fill="#fbbf24" text-anchor="middle">FD</text>
+</svg>
